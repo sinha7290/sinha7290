@@ -41,7 +41,7 @@ I am a computational and systems biologist working at the intersection of **netw
 | Platform | Purpose | Code |
 | :--- | :--- | :--- |
 | **CANDiT** | Machine learning prioritization of differentiation therapy targets in cancer and fibrosis · *Cell Reports Medicine* 2025 | [Prodiff](https://github.com/sinha7290/Prodiff) |
-| **COMPASS** | Composite activity scoring for deterministic digital biomarkers, delivered as a browser based platform | [COMPASSprep](https://github.com/sasinha7290/COMPASSprep) · [GEO2COMPASS](https://github.com/sasinha7290/GEO2COMPASS) |
+| **COMPASS** | Composite activity scoring for deterministic digital biomarkers, delivered as a browser based platform | [COMPASS]([(https://compass.precsn.com/)] |
 | **SMaRT** | Boolean to continuum model of macrophage reactivity and tolerance, validated across >12,500 transcriptomic profiles · *eBioMedicine* 2023, *JCI* 2025 | see publications |
 | **F.O.R.W.A.R.D** | Network based therapeutic target prioritization across multi omic datasets | *patent pending — code not public* |
 | **AXIOM Bio** | Foundational Boolean logic model of cellular decision making and disease · | Under review |
