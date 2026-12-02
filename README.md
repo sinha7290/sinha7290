@@ -1,4 +1,4 @@
-<h1 align="center">Dr. Saptarshi Sinha</h1>
+<h1 align="center">Saptarshi Sinha</h1>
 
 <p align="center">
   <b>Assistant Project Scientist</b> · Department of Cellular and Molecular Medicine<br/>
